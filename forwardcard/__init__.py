@@ -29,7 +29,7 @@ class ForwardCard(commands.Cog):
             f"**{card.capitalize()} card** from **{interaction.user.mention}**: {message}",
             allowed_mentions=discord.AllowedMentions.none(),
         )
-        await ctx.author.send(f"Your {card} card has been sent:\n> {message}")
+        await interaction.user.send(f"Your card has been sent:\n> {message}")
             
 
 
