@@ -29,7 +29,7 @@ class ForwardCard(commands.Cog):
             f"**{card.capitalize()} card** from **{interaction.user.mention}**: {message}",
             allowed_mentions=discord.AllowedMentions.none(),
         )
-        await interaction.user.send(f"Your card has been sent:\n> {message}")
+        await interaction.user.send(f"Your **{card.capitalize()} card** from **{interaction.user.mention}** card has been sent:\n> {message}")
         await interaction.response.send_message(
             f"A copy of your card was sent to your DMs",
             ephemeral=True,
