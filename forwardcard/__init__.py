@@ -12,13 +12,13 @@ class ForwardCard(commands.Cog):
     def __init__(self, bot: Red):
         self.bot = bot
 
-    @app_commands.command(name="sendcard")
+    @app_commands.command(name="forwardcard")
     @app_commands.describe(
         card="Which type of card this is",
         message="The text of your card",
     )
     @app_commands.guild_only()
-    async def sendcard(
+    async def forwardcard(
         self,
         interaction: discord.Interaction,
         card: Literal["white", "black"],
