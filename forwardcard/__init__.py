@@ -29,10 +29,8 @@ class ForwardCard(commands.Cog):
             f"**{card.capitalize()} card** from **{interaction.user.mention}**: {message}",
             allowed_mentions=discord.AllowedMentions.none(),
         )
-        await interaction.response.send_message(
-            f"Your {card} card has been sent:\n> {message}",
-            ephemeral=True,
-        )
+        await ctx.author.send(f"Your {card} card has been sent:\n> {message}")
+            
 
 
 async def setup(bot: Red):
